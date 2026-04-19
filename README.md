@@ -197,9 +197,5 @@ This project is for **educational purposes only** and should not be used as a su
 
 ---
 
-##  Links
-
-* GitHub Repository: https://github.com/your-username/your-repo-name
-* Demo Video: Add your YouTube link here
 
 ---
